@@ -16,6 +16,10 @@ Built for the WeMakeDevs **First Commit** hackathon (Bharat Builds Tour), Ship I
 
 </div>
 
+**Built by Abhinav Singh · accessibility-first tax UX** · [Portfolio context ↗](https://abhinav-portfolio-drab.vercel.app/#archive)
+
+<img src="https://raw.githubusercontent.com/abhinav0singh/abhinav-portfolio/main/public/projects/taxsaathi.png" width="100%" alt="TaxSaathi tax calculator interface" />
+
 ---
 
 ## Why this exists
